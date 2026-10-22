@@ -1,6 +1,6 @@
 # Danyil Nepyivoda
 
-Mathematics and Economics at the University of St Andrews (2023–2027). I build AI systems end to
+Financial Economics and Mathematics at the University of St Andrews (2023–2027). I build AI systems end to
 end: the orchestration, the verification, the knowledge base, and the product on top.
 
 ## Current work
