@@ -1,14 +1,11 @@
 # Danyil Nepyivoda
 
-Financial Economics and Mathematics at the University of St Andrews (2023–2027). I build AI systems end to
-end: the orchestration, the verification, the knowledge base, and the product on top.
+Financial Economics and Mathematics at the University of St Andrews (2023–2027).
 
 ## Current work
 
 - [ppwr-evidence-register](https://github.com/danyilnep/ppwr-overview): overview of a compliance
   evidence register for EU packaging regulation (PPWR). The product itself is private.
-- agent-seam: an execution seam for Claude Code builder agents. Plan, gate, build, blind-verify;
-  seat selection; wave state; every tool self-tests. Public release in preparation.
 
 ## Before that
 
